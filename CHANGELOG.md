@@ -29,6 +29,32 @@ The format is based on Keep a Changelog (https://keepachangelog.com/en/1.1.0/), 
 
 </details>
 
+## 2027.1.1
+### Changed
+- Moved certs to a directory.
+- All dialogues are made with TKinter.
+### Added
+- Added support for SecureCRT 9.8.
+- Scanning with Bandit.
+- Architecual considerations in the wiki.
+### Fixed
+- Revised .pylintrc and revalidated code.
+- Validated and revised code against Bandit.
+- Misspelling of return value in get_model().
+- Removed float in number matching that could generate a wrong match.
+- Removed duplicate row in dns_query().
+- crt_connect_ssh_start() was missing password validation before illegal character check.
+- Incorrect matching in crt_connect_serial().
+- Large overhaul of mainmenu().
+- Overhaul of all inline documentation.
+
+## 2026.11.2
+### Changed
+- Interim update changed from 15 to 2880 minutes.
+### Fixed
+- A prompt from an old test was left behind.
+- Strip whitespace after site name used in SNMP location and hostname.
+
 ## 2026.11.1
 ### Added
 - Idendifying module and populate interface example in access port dialogue.
