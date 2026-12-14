@@ -33,10 +33,17 @@ The format is based on Keep a Changelog (https://keepachangelog.com/en/1.1.0/), 
 ### Changed
 - Moved certs to a directory.
 - All dialogues are made with TKinter.
+- Large overhaul of mainmenu().
+- Overhaul of all inline documentation.
+- Rewrite of all docstrings.
+- Passbolt in functions are now moved to a seperate function.
+- crt_box_message() is now using crt_box_buttons() instead.
+- dns_query() is optimized.
 ### Added
 - Added support for SecureCRT 9.8.
 - Scanning with Bandit.
 - Architecual considerations in the wiki.
+- Documentation in the wiki.
 ### Fixed
 - Revised .pylintrc and revalidated code.
 - Validated and revised code against Bandit.
@@ -45,8 +52,6 @@ The format is based on Keep a Changelog (https://keepachangelog.com/en/1.1.0/), 
 - Removed duplicate row in dns_query().
 - crt_connect_ssh_start() was missing password validation before illegal character check.
 - Incorrect matching in crt_connect_serial().
-- Large overhaul of mainmenu().
-- Overhaul of all inline documentation.
 
 ## 2026.11.2
 ### Changed
