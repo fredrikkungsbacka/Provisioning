@@ -1,5 +1,5 @@
 # Cisco Provisioning Script
-[Alt text](https://github.com/fredrikkungsbacka/Provisioning/blob/main/mainmenu.png)
+!(https://github.com/fredrikkungsbacka/Provisioning/blob/main/mainmenu.png)
 
 This is a script to provision, make standard changes and reporting to Cisco devices at Kungsbacka kommun.
 It provides integration with:
